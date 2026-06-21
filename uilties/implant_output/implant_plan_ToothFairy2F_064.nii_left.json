@@ -1,0 +1,56 @@
+{
+    "markups": [
+        {
+            "type": "Line",
+            "name": "ImplantPath",
+            "controlPoints": [
+                {
+                    "position": [
+                        31.20000123977661,
+                        39.30000156164169,
+                        16.200000643730164
+                    ]
+                },
+                {
+                    "position": [
+                        38.126230438302116,
+                        39.30000156164169,
+                        1.8948381460568378
+                    ]
+                }
+            ],
+            "coordinateSystem": "LPS",
+            "locked": false
+        },
+        {
+            "type": "Fiducial",
+            "name": "EntryPoint",
+            "controlPoints": [
+                {
+                    "position": [
+                        31.20000123977661,
+                        39.30000156164169,
+                        16.200000643730164
+                    ]
+                }
+            ],
+            "coordinateSystem": "LPS",
+            "locked": false
+        },
+        {
+            "type": "Fiducial",
+            "name": "FinalPoint",
+            "controlPoints": [
+                {
+                    "position": [
+                        38.126230438302116,
+                        39.30000156164169,
+                        1.8948381460568378
+                    ]
+                }
+            ],
+            "coordinateSystem": "LPS",
+            "locked": false
+        }
+    ]
+}

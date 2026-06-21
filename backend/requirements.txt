@@ -1,0 +1,30 @@
+# FastAPI and Server
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.17
+python-dotenv==1.0.0
+
+# Deep Learning
+torch>=2.0.0
+numpy<2
+
+# nnUNet
+nnunetv2
+
+# Medical Image Processing
+SimpleITK
+
+# Utilities
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# HTTP Client (for DeepSeek API)
+httpx>=0.27.0
+
+# Authentication
+sqlalchemy[asyncio]=2.0.36
+aiomysql=0.2.0
+pwdlib=0.1.0
+pyjwt=2.10.1
+fastapi-mail=1.4.1
+aiosmtplib=3.0.1
